@@ -1,42 +1,42 @@
 /** WLC Inventory SQL **/
 
-Items
-	id 		primary
-	identifier	unique_identifier
-	description 
-	status		enum
-	datetime_added
-	datetime_updated
-	datetime_deleted
+# Items 
+* id
+* identifier	unique_identifier
+* description 
+* status
+* datetime_added
+* datetime_updated
+* datetime_deleted
 
-Departments
-	id
-	name
+# Departments
+* id
+* name
 
-Department_Items
-	item_id
-	department_id
+# Department_Items
+* item_id
+* department_id
 
-Requesition
-	id
-	type
-	department_id
-	requester_id
-	provider_id
-	purpose
-	datetime_added
-	datetime_provided
+# Requesition
+* id
+* type
+* department_id
+* requester_id
+* provider_id
+* purpose
+* datetime_added
+* datetime_provided
 
-Item_Requesition
-	item_id
-	requesition_id
+# Item_Requesition
+* item_id
+* requesition_id
 
-Users
-	id
-	email
-	password
-	firstname
-	lastname	
-	middlename
-	status
-	user_type
+# Users
+* id
+* email
+* password
+* firstname
+* lastname	
+* middlename
+* status
+* user_type
