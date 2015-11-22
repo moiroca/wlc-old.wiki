@@ -17,7 +17,7 @@
 * item_id
 * department_id
 
-# Requesition
+# Requisition
 * id
 * type
 * department_id
@@ -27,7 +27,7 @@
 * datetime_added
 * datetime_provided
 
-# Item_Requesition
+# Item_Requisition
 * item_id
 * requesition_id
 
